@@ -1,0 +1,14 @@
+{
+  "n": 20,
+  "LR_RMSE": 73820.23271016104,
+  "LR_sMAPE": 0.1830456494252964,
+  "RF_RMSE": 70854.26578053243,
+  "RF_sMAPE": 0.20085062913555682,
+  "test_peak_threshold_p90": 370803.15300000005,
+  "n_peak": 2,
+  "input_file": "fig08_season_predictions.csv",
+  "models": [
+    "LR",
+    "RF"
+  ]
+}

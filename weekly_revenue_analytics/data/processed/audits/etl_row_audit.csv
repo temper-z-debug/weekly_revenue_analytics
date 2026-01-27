@@ -1,0 +1,6 @@
+﻿step,rows_before,rows_after,removed,removed_share,note
+raw_loaded,1067371,1067371,0,0.0,Online Retail II raw transactions (normalized)
+drop_exact_duplicates,1067371,1033036,34335,0.032167821685243465,Exact row-level duplicates removed
+remove_cancellations,1033036,1013932,19104,0.01849306316527207,InvoiceNo starting with 'C' removed
+keep_valid_sales,1013932,1007913,6019,0.00593629553066675,Quantity>0 and UnitPrice>0
+drop_bad_dates,1007913,1007913,0,0.0,Drop rows with invalid InvoiceDate parsing

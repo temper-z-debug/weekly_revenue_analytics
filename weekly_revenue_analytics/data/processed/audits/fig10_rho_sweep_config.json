@@ -1,0 +1,19 @@
+{
+  "n_sim": 50000,
+  "base_seed": 123,
+  "rho_grid": [
+    -0.6,
+    -0.3,
+    0.0,
+    0.3,
+    0.6
+  ],
+  "left_tail_p_max": 0.1,
+  "alpha": 0.05,
+  "scipy_available_for_norm": true,
+  "notes": [
+    "Orders are generated via Z = Phi^{-1}(U), then O = mu + sd*Z clipped at 0.",
+    "AOV generated via empirical Gamma PPF approximation using Monte Carlo quantile interpolation.",
+    "Summary CSV includes VaR/CVaR and distribution moments per rho."
+  ]
+}

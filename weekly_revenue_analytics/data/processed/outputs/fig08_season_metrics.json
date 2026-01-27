@@ -1,0 +1,30 @@
+{
+  "test_weeks": 20,
+  "lag_weeks": 1,
+  "features": [
+    "revenue_lag1",
+    "orders_lag1",
+    "aov_lag1",
+    "active_customers_lag1",
+    "sin_woy",
+    "cos_woy"
+  ],
+  "n_train": 83,
+  "n_test": 20,
+  "LR_season": {
+    "MAE": 51366.64417672452,
+    "RMSE": 73820.23271016103,
+    "sMAPE": 0.1830456494252964
+  },
+  "RF_season": {
+    "MAE": 52676.58437251276,
+    "RMSE": 70854.26578053241,
+    "sMAPE": 0.2008506291355568
+  },
+  "rf_params": {
+    "n_estimators": 400,
+    "min_samples_leaf": 2,
+    "random_state": 42
+  },
+  "season_features": "sin/cos encoding of ISO week-of-year"
+}

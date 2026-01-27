@@ -1,0 +1,19 @@
+{
+  "n_weeks": 104,
+  "block_len": 8,
+  "n_boot": 2000,
+  "alpha": 0.05,
+  "VaR_point": 109574.22750000001,
+  "CVaR_point": 89933.96666666666,
+  "VaR_boot_mean": 112264.7828841,
+  "VaR_boot_ci95": [
+    91034.06245,
+    132503.55
+  ],
+  "CVaR_boot_mean": 96782.27766845834,
+  "CVaR_boot_ci95": [
+    77706.74,
+    118031.68903124999
+  ],
+  "note": "Moving Block Bootstrap preserves short-range dependence; CI reflects sampling uncertainty under this resampling scheme."
+}

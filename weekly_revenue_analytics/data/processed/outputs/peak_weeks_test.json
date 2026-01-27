@@ -1,0 +1,7 @@
+{
+  "definition": "Peak weeks in test period defined by revenue >= p90 (top decile) within the test slice.",
+  "p90_threshold": 370803.15300000005,
+  "n_peak": 2,
+  "source_predictions": "C:\\Users\\zhong'c'x'j'x\\Desktop\\weekly_revenue_analytics\\data\\processed\\fig08_predictions.csv",
+  "baseline_merged": true
+}

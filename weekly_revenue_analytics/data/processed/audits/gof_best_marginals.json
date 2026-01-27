@@ -1,0 +1,17 @@
+{
+  "AOV_best": {
+    "name": "Lognormal",
+    "params": [
+      0.3481932325937371,
+      260.5106577876516,
+      232.94540980030078
+    ],
+    "AIC": 1215.4669557110626,
+    "BIC": 1223.4001284084868,
+    "KS_p": 0.5927653689039536,
+    "CvM_p": 0.47862291258875733
+  },
+  "Orders_table_path": "gof_orders_candidates.csv",
+  "AOV_table_path": "gof_aov_candidates.csv",
+  "note": "KS/CvM p-values are based on fitted parameters (optimistic). State this as an approximation in the report."
+}

@@ -1,0 +1,46 @@
+{
+  "n_rows": 1007913,
+  "n_cols": 8,
+  "columns": [
+    {
+      "name": "InvoiceNo",
+      "dtype": "object",
+      "missing_rate": 0.0
+    },
+    {
+      "name": "StockCode",
+      "dtype": "object",
+      "missing_rate": 0.0
+    },
+    {
+      "name": "Description",
+      "dtype": "object",
+      "missing_rate": 0.0
+    },
+    {
+      "name": "Quantity",
+      "dtype": "int64",
+      "missing_rate": 0.0
+    },
+    {
+      "name": "InvoiceDate",
+      "dtype": "datetime64[ns]",
+      "missing_rate": 0.0
+    },
+    {
+      "name": "UnitPrice",
+      "dtype": "float64",
+      "missing_rate": 0.0
+    },
+    {
+      "name": "CustomerID",
+      "dtype": "float64",
+      "missing_rate": 0.22669416904038345
+    },
+    {
+      "name": "Country",
+      "dtype": "object",
+      "missing_rate": 0.0
+    }
+  ]
+}

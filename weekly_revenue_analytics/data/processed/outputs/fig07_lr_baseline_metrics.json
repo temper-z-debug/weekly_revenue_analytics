@@ -1,0 +1,16 @@
+{
+  "model": "LinearRegression baseline",
+  "features": [
+    "revenue_lag1"
+  ],
+  "lag_weeks": 1,
+  "test_weeks": 20,
+  "n_train": 83,
+  "n_test": 20,
+  "test_peak_threshold_p90": 370803.15300000005,
+  "MAE": 57179.96613457062,
+  "RMSE": 79420.33656415356,
+  "sMAPE": 0.20856950243640746,
+  "intercept": 62261.401776853905,
+  "coef_revenue_lag1": 0.650851074505745
+}

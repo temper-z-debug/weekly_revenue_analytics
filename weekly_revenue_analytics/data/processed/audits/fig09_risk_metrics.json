@@ -1,0 +1,26 @@
+{
+  "alpha": 0.05,
+  "seed": 42,
+  "n_sim": 50000,
+  "VaR": 86590.50401317446,
+  "CVaR": 63095.70903001655,
+  "marginals": {
+    "orders": {
+      "dist": "Normal clipped at 0",
+      "mu": 385.3557692307692,
+      "sd": 120.8841954279256,
+      "n_obs": 104
+    },
+    "aov": {
+      "dist": "Gamma",
+      "k": 26.03924421454018,
+      "theta": 19.53949073095493,
+      "n_obs": 104
+    }
+  },
+  "artifact_links": {
+    "params_json": "C:\\Users\\zhong'c'x'j'x\\Desktop\\weekly_revenue_analytics\\data\\processed\\params\\fig09_uq_params.json",
+    "sim_summary_csv": "C:\\Users\\zhong'c'x'j'x\\Desktop\\weekly_revenue_analytics\\data\\processed\\sim\\fig09_revenue_sim_summary.csv",
+    "figure_png": "C:\\Users\\zhong'c'x'j'x\\Desktop\\weekly_revenue_analytics\\figures\\fig09.png"
+  }
+}

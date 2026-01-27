@@ -1,0 +1,88 @@
+{
+  "fig": "fig17",
+  "panel_path": "C:\\Users\\zhong'c'x'j'x\\Desktop\\weekly_revenue_analytics\\data\\processed\\datasets\\weekly_panel.parquet",
+  "columns": {
+    "orders": "orders",
+    "aov": "aov"
+  },
+  "n_rows_used": 104,
+  "n_mc": 60000,
+  "alpha": 0.05,
+  "seed": 43,
+  "nu": 4.0,
+  "rho_grid": [
+    -0.6,
+    -0.4,
+    -0.2,
+    0.0,
+    0.19999999999999996,
+    0.3999999999999999,
+    0.6
+  ],
+  "orders_truncnorm_params": {
+    "mu": 385.3557692307692,
+    "sigma": 120.8841954279256
+  },
+  "aov_lognormal_params": {
+    "mu_log": 6.216202327850548,
+    "sigma_log": 0.17216243824640182
+  },
+  "results_table": [
+    {
+      "rho": -0.6,
+      "VaR_gaussian": 106260.16502076849,
+      "CVaR_gaussian": 81462.94188708569,
+      "VaR_tcopula": 106083.08922378109,
+      "CVaR_tcopula": 81469.25313673793,
+      "nu": 4.0
+    },
+    {
+      "rho": -0.4,
+      "VaR_gaussian": 99403.95612581146,
+      "CVaR_gaussian": 75139.29762036866,
+      "VaR_tcopula": 99386.33395739339,
+      "CVaR_tcopula": 75702.80560848211,
+      "nu": 4.0
+    },
+    {
+      "rho": -0.2,
+      "VaR_gaussian": 94012.74515753244,
+      "CVaR_gaussian": 70724.6072050317,
+      "VaR_tcopula": 94638.8532054886,
+      "CVaR_tcopula": 70139.99667774564,
+      "nu": 4.0
+    },
+    {
+      "rho": 0.0,
+      "VaR_gaussian": 89299.49500843795,
+      "CVaR_gaussian": 66223.34087130752,
+      "VaR_tcopula": 89202.947887921,
+      "CVaR_tcopula": 66103.1803740748,
+      "nu": 4.0
+    },
+    {
+      "rho": 0.19999999999999996,
+      "VaR_gaussian": 84493.7484331224,
+      "CVaR_gaussian": 61741.060991944374,
+      "VaR_tcopula": 83935.20627355714,
+      "CVaR_tcopula": 61746.09711098966,
+      "nu": 4.0
+    },
+    {
+      "rho": 0.3999999999999999,
+      "VaR_gaussian": 80960.14900767241,
+      "CVaR_gaussian": 59242.97782801502,
+      "VaR_tcopula": 80530.35430409107,
+      "CVaR_tcopula": 57703.017920100785,
+      "nu": 4.0
+    },
+    {
+      "rho": 0.6,
+      "VaR_gaussian": 77957.84141887551,
+      "CVaR_gaussian": 56197.04628911713,
+      "VaR_tcopula": 77161.46709034305,
+      "CVaR_tcopula": 55415.96997437631,
+      "nu": 4.0
+    }
+  ]
+}

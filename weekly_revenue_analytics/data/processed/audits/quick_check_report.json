@@ -1,0 +1,35 @@
+{
+  "shape": [
+    1067371,
+    8
+  ],
+  "columns": [
+    "InvoiceNo",
+    "StockCode",
+    "Description",
+    "Quantity",
+    "InvoiceDate",
+    "UnitPrice",
+    "CustomerID",
+    "Country"
+  ],
+  "missing_required_cols": [],
+  "missing_rates": {
+    "InvoiceNo": 0.0,
+    "StockCode": 0.0,
+    "Description": 0.0041054141437232225,
+    "Quantity": 0.0,
+    "InvoiceDate": 0.0,
+    "UnitPrice": 0.0,
+    "CustomerID": 0.22766872999172733,
+    "Country": 0.0
+  },
+  "date_min": "2009-12-01 07:45:00",
+  "date_max": "2011-12-09 12:50:00",
+  "bad_date_share": 0.0,
+  "cancel_share": 0.018263565339511754,
+  "qty_leq_0_share": 0.021501427338760374,
+  "price_leq_0_share": 0.005815222635803296,
+  "duplicated_row_share": 0.032167821685243465,
+  "total_revenue_sum_non_cancel_raw_level": 20813918.428
+}

@@ -1,0 +1,10 @@
+{
+  "n_folds": 43,
+  "train_min": 60,
+  "horizon": 1,
+  "step": 1,
+  "lr_rmse_mean": 40210.68064984045,
+  "lr_rmse_std": 40202.34248666498,
+  "rf_rmse_mean": 35871.620317114495,
+  "rf_rmse_std": 37971.799260077125
+}

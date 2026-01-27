@@ -1,0 +1,24 @@
+{
+  "alpha": 0.05,
+  "n_sim": 50000,
+  "n_rep": 30,
+  "rho_grid": [
+    -0.6,
+    -0.3,
+    0.0,
+    0.3,
+    0.6
+  ],
+  "base_seed": 202,
+  "gamma_ppf_ref_n": 250000,
+  "gamma_ppf_ref_seed": 7,
+  "gamma_ref_cache": "C:\\Users\\zhong'c'x'j'x\\Desktop\\weekly_revenue_analytics\\data\\processed\\sim\\fig11_gamma_ref.npz",
+  "marginals_source": "C:\\Users\\zhong'c'x'j'x\\Desktop\\weekly_revenue_analytics\\data\\processed\\params\\fig09_uq_params.json",
+  "notes": [
+    "Fixed marginals read from fig09_uq_params.json.",
+    "Dependence varies via Gaussian copula correlation rho.",
+    "Orders: Normal(mu, sd) using latent z1, clipped at 0 (avoids redundant cdf/ppf round-trip).",
+    "AOV: Gamma inverse-CDF approximated by parameter-aware reference-sample interpolation (cached).",
+    "95% CI computed as mean ± 1.96*SE across replications."
+  ]
+}

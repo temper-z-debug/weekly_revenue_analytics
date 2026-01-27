@@ -1,0 +1,27 @@
+{
+  "n_weeks": 104,
+  "week_start_min": "2009-11-30",
+  "week_start_max": "2011-12-05",
+  "expected_weeks_if_continuous": 106,
+  "missing_weeks": 2,
+  "columns": [
+    "week_start",
+    "revenue",
+    "orders",
+    "units",
+    "active_customers",
+    "aov"
+  ],
+  "definitions": {
+    "week_start": "Monday-based week start derived from InvoiceDate (normalized date).",
+    "revenue": "sum(Quantity * UnitPrice) per week",
+    "orders": "nunique(InvoiceNo) per week",
+    "units": "sum(Quantity) per week (Quantity>0 enforced in cleaning step)",
+    "active_customers": "nunique(CustomerID) per week; missing CustomerID excluded from this count, but revenue is retained",
+    "aov": "revenue / orders per week"
+  },
+  "revenue_sum_clean_transactions": 20476260.448,
+  "revenue_sum_weekly_panel": 20476260.448,
+  "revenue_sum_match_abs_tol": 1e-06,
+  "revenue_sum_match": true
+}

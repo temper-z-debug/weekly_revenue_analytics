@@ -1,0 +1,26 @@
+{
+  "seed": 42,
+  "N_sim": 50000,
+  "alpha": 0.05,
+  "orders_fit": {
+    "distribution": "Normal(mu, sd) clipped at 0",
+    "mu": 385.3557692307692,
+    "sd": 120.8841954279256,
+    "n_obs": 104
+  },
+  "aov_fit": {
+    "distribution": "Gamma(k, theta)",
+    "k": 26.03924421454018,
+    "theta": 19.53949073095493,
+    "n_obs": 104
+  },
+  "risk_metrics_on_R_sim": {
+    "VaR": 86590.50401317446,
+    "CVaR": 63095.70903001655
+  },
+  "scipy_available_for_pdf_overlay": true,
+  "notes": [
+    "VaR/CVaR computed from simulated revenue samples (left-tail).",
+    "Orders draws are clipped at 0 to enforce non-negativity."
+  ]
+}

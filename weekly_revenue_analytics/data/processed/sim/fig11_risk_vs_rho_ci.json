@@ -1,0 +1,19 @@
+{
+  "alpha": 0.05,
+  "n_sim": 50000,
+  "n_rep": 30,
+  "rho_grid": [
+    -0.6,
+    -0.3,
+    0.0,
+    0.3,
+    0.6
+  ],
+  "base_seed": 202,
+  "marginals_source": "C:\\Users\\zhong'c'x'j'x\\Desktop\\weekly_revenue_analytics\\data\\processed\\fig09_uq_params.json",
+  "notes": [
+    "Fixed marginals (Orders Normal clipped at 0; AOV Gamma) read from fig09_uq_params.json.",
+    "Only dependence varies via Gaussian copula rho.",
+    "95% CI computed as mean ± 1.96*SE across replications."
+  ]
+}
